@@ -37,10 +37,12 @@ Full numbers are in `results/summary_run1.txt` (typed from screenshots of the ru
 | Share of time frozen per patient | Spearman 0.89 | |
 | Early prediction, 2 s ahead (Gradient Boosting) | AUPRC 0.13 | chance 0.05 |
 | Sensors (Random Forest, detection AUPRC) | all four 0.72, right ankle alone 0.70, left ankle 0.44 | |
-![Right ankle](freeze_ankleR_acc_x.png)
-![Left ankle](freeze_ankleL_acc_x.png)
-![Wrist](freeze_wrist_acc_x.png)
 
+![Right ankle](results/freeze_ankleR_acc_x.png)
+
+![Left ankle](results/freeze_ankleL_acc_x.png)
+
+![Wrist](results/freeze_wrist_acc_x.png)
 ## Limitations
 - False alarms are high (about 140-170 per hour), so this is not usable as a device yet.
 - Freeze-type classification is weak, especially for shuffling.
