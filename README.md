@@ -51,7 +51,3 @@ Full numbers are in `results/summary_run1.txt` (typed from screenshots of the ru
 - Try XGBoost and feature selection
 - Investigate the left/right ankle gap
 - Report patient-level results, not only pooled ones
-
-## Credits
-Developed with AI assistance (Claude). Dataset: Borzì, L. et al., FoG-STAR, Zenodo,
-doi:10.5281/zenodo.17838806 and *Scientific Data* 13, 305 (2026), doi:10.1038/s41597-026-06645-1.
